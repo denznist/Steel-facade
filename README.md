@@ -1,2 +1,2 @@
 # Steel-facade
-Claude is an open-source HTML game. HTML code will be shared, and generally, the APK file will be provided. 
+Steel-facade is an open-source HTML game created with Claude. HTML code will be shared, and generally, APK files will be provided occasionally in Releases.
